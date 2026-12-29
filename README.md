@@ -16,15 +16,17 @@
 
 [Подробнее о кейсе](cases/ai-support-platform/README.md)
 
-### Следующий кейс — название
+### tma-cabinet-demo
 
-**Задача** — заполнить.
+**Задача** — показать личный кабинет внутри Telegram Mini App.
 
-**Решение** — заполнить.
+**Решение** — реализовал клиентское демо с экраном кабинета, настройками и интеграцией элементов интерфейса Telegram.
 
-**Стек** — заполнить.
+**Стек** — React, TypeScript, Vite, TanStack Query, SCSS Modules, Telegram Web Apps SDK.
 
-**Результат** — заполнить.
+**Результат** — демо с загрузкой и обработкой ошибок, локальной имитацией окружения Telegram и тестами.
+
+[Подробнее о кейсе](cases/tma-cabinet-demo/README.md) · [Исходный код](https://github.com/Daniilbyr/tma-cabinet-demo)
 
 ## Как я работаю
 
