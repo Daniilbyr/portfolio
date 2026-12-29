@@ -28,6 +28,31 @@
 
 [Подробнее о кейсе](cases/tma-cabinet-demo/README.md) · [Исходный код](https://github.com/Daniilbyr/tma-cabinet-demo)
 
+### Telegram Knowledge Assistant
+
+**Задача** — показать работу бота с базой знаний, оператором и записью.
+
+**Решение** — реализовал поиск по статьям, опциональную генерацию ответа и пошаговую запись через API.
+
+**Стек** — Python, aiogram 3, TF-IDF, Docker.
+
+**Результат** — демонстрационный проект с инструкцией запуска и тестами.
+
+[Исходный код](https://github.com/Daniilbyr/telegram-knowledge-assistant)
+
+### Booking Service API
+
+**Задача** — выделить запись на услуги в отдельный сервис для бота и других клиентов.
+
+**Решение** — реализовал создание и отмену записей, фильтрацию и проверку занятости слота.
+
+**Стек** — Python, FastAPI, SQLAlchemy, PostgreSQL, Docker Compose.
+
+**Результат** — API с документацией OpenAPI и тестами на SQLite.
+
+[Исходный код](https://github.com/Daniilbyr/booking-service-api)
+
+
 ## Как я работаю
 
 1. Уточняю задачу и проектирую архитектуру.
