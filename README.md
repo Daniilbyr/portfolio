@@ -14,7 +14,9 @@
 
 **Результат** — в одном диалоге доступны ответы, запись и передача оператору. В отдельной демонстрационной реализации локально прошли 12 тестов. Данные о количестве обращений и экономии времени исходного проекта не предоставлены.
 
-[Смотреть немое видео локального демо](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/media/ai-support-demo.mp4)
+![Локальное демо обработки обращения](https://raw.githubusercontent.com/Daniilbyr/ai-support-platform/main/docs/media/ai-support-demo.gif)
+
+[Полная запись MP4](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/media/ai-support-demo.mp4)
 
 ### [Telegram Knowledge Assistant](https://github.com/Daniilbyr/telegram-knowledge-assistant)
 
