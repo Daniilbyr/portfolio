@@ -1,6 +1,6 @@
 # Обо мне
 
-Разрабатываю Telegram-ботов и ИИ-ассистентов на Python. Работаю с aiogram 3, FastAPI, PostgreSQL и Docker. Проектирую клиентские сценарии, подключаю базы знаний и развёртываю приложения на VPS.
+Помогаю бизнесу обрабатывать входящие обращения в Telegram. Разрабатываю ассистентов для ответов по базе знаний, записи на услуги и передачи сложных вопросов менеджеру.
 
 ## Кейсы
 
@@ -43,6 +43,8 @@
 **Стек** — React, TypeScript, Vite, TanStack Query, SCSS Modules, Telegram Web Apps SDK.
 
 **Результат** — демо с состояниями загрузки и ошибки, имитацией окружения Telegram и тестами.
+
+[Предложение по обработке входящих обращений](offers/inbound-support.md) · [Пример недельного отчёта](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/weekly-report-example.md)
 
 ## Как я работаю
 
