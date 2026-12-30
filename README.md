@@ -12,7 +12,7 @@
 
 **Стек** — Python, RAG, Docker, VPS / Yandex Cloud.
 
-**Результат** — завершённая платформа для клиентских обращений и записи.
+**Результат** — в одном диалоге доступны ответы, запись и передача оператору. В отдельной демонстрационной реализации локально прошли 12 тестов. Данные о количестве обращений и экономии времени исходного проекта не предоставлены.
 
 ### [Telegram Knowledge Assistant](https://github.com/Daniilbyr/telegram-knowledge-assistant)
 
@@ -22,7 +22,7 @@
 
 **Стек** — Python, aiogram 3, TF-IDF, Docker.
 
-**Результат** — демонстрационный проект с тестами и инструкцией по запуску.
+**Результат** — локально прошли 8 тестов поиска и обработки даты записи. Работа с реальными обращениями клиентов не измерялась.
 
 ### [Booking Service API](https://github.com/Daniilbyr/booking-service-api)
 
@@ -32,7 +32,7 @@
 
 **Стек** — Python, FastAPI, SQLAlchemy, PostgreSQL, Docker Compose.
 
-**Результат** — API с документацией OpenAPI и тестами на SQLite.
+**Результат** — 5 локальных тестов прошли на SQLite, включая повторную запись после отмены и проверку занятого слота. API доступен через OpenAPI.
 
 ### [Telegram Mini App](cases/tma-cabinet-demo/README.md)
 
@@ -42,9 +42,11 @@
 
 **Стек** — React, TypeScript, Vite, TanStack Query, SCSS Modules, Telegram Web Apps SDK.
 
-**Результат** — демо с состояниями загрузки и ошибки, имитацией окружения Telegram и тестами.
+**Результат** — доступны экран кабинета и настройки, состояния загрузки и ошибки, имитация окружения Telegram. Данные API тестовые.
 
 [Предложение по обработке входящих обращений](offers/inbound-support.md) · [Пример недельного отчёта](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/weekly-report-example.md)
+
+[Шаблон кейса](templates/portfolio_readme.md)
 
 ## Как я работаю
 

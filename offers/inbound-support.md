@@ -24,7 +24,7 @@
 
 ## Посмотреть реализацию
 
-[AI Support Platform](https://github.com/Daniilbyr/ai-support-platform) содержит код бота, API и локальный сценарий демонстрации. Подключение живого Telegram-бота требует отдельного запуска.
+[AI Support Platform](https://github.com/Daniilbyr/ai-support-platform) содержит код бота, API и локальный сценарий демонстрации. Подготовлены [инструкция запуска](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/live-demo.md) и [сценарий видео](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/video-storyboard.md). Ссылка на живого бота появится после запуска и проверки.
 
 ## Обсудить задачу
 
