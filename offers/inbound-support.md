@@ -26,6 +26,8 @@
 
 [AI Support Platform](https://github.com/Daniilbyr/ai-support-platform) содержит код бота, API и локальный сценарий демонстрации. Подготовлены [инструкция запуска](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/live-demo.md) и [сценарий видео](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/video-storyboard.md). Ссылка на живого бота появится после запуска и проверки.
 
+[Немое видео локального демо](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/media/ai-support-demo.mp4) показывает поиск, запись и передачу оператору на учебных данных.
+
 ## Обсудить задачу
 
 Напишите в [Telegram @xarpback](https://t.me/xarpback). Укажите, откуда приходят обращения, какие вопросы повторяются и кто принимает записи.
